@@ -1,0 +1,17 @@
+Ryma Khaldi
+
+- Création des classes Vehicule, Voiture, Moto et Camion.
+
+- Création des interfaces Louable et Entretenable.
+
+- Création de la classe GestionFlotte.
+
+- Création de la classe Location.
+
+- Lecture et validation du fichier CSV.
+
+- Gestion des exceptions personnalisées.
+
+- Tests et exécution du projet.
+
+- Rédaction de la documentation.

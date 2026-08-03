@@ -1,0 +1,25 @@
+RAPPORT DE GESTION DE FLOTTE
+
+Nombre de véhicules : 3
+Véhicules disponibles : 3
+
+Tests effectués :
+- Location d'une voiture
+- Retour d'une voiture
+- Entretien d'un camion
+- Calcul des tarifs de location
+- Lecture du fichier CSV
+- Validation d'une donnée invalide
+
+Tarifs calculés pour 5 jours :
+- Voiture : 250.0
+- Moto : 135.0
+- Camion : 720.0
+
+Gestion des erreurs :
+- Tarif invalide détecté : -50.0
+
+Fichiers fournis :
+- README.md
+- contributions.txt
+- vehicules.csv
